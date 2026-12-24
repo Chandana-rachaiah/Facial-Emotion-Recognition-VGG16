@@ -1,0 +1,22 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset
+dataset/
+*.zip
+
+# Model checkpoints
+models/
+models_v2/
+
+# Temporary files
+.pytest_cache/
+.vscode/
+
+# Temporary training history
+output/history.json
+output_v2/history.json
